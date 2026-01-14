@@ -1,0 +1,91 @@
+# .gitignore
+
+# Secret environment variables
+.env
+
+# Local database file
+db.sqlite3
+*.sqlite3
+*.sqlite3-journal
+
+# Virtual Environment
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Django static and media files
+/staticfiles/
+/media/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+
+# Unit test / coverage reports
+.pytest_cache/
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Log files
+*.log
+
+# Example / Template files (don't ignore usually, but ignore if copy)
+# .env.example
+
+# Django local settings
+**/local_settings.py

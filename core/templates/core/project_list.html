@@ -1,0 +1,126 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<section class="section bg-light">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+
+        <!-- Portfolio Hub Note -->
+        <div class="alert alert-info text-center mb-4" role="alert">
+            This portfolio works as a <strong>hub</strong>, where I integrated some of my projects
+            for better visualization. They are running in <strong>demonstration mode</strong>, and
+            login requests were removed to provide a faster experience.
+        </div>
+
+        <div class="row mb-5">
+            <h3 class="mb-4 text-dark-blue border-bottom pb-2">Professional Projects</h3>
+
+            <!-- Reforço Escolar -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="project-card">
+                    <a href="/projetos/reforco/">
+                        <img src="{% static 'img/project-reforco.png' %}" alt="Reforço Escolar Dashboard"
+                            class="project-image">
+                    </a>
+                    <div class="project-content">
+                        <h3 class="project-title">Reforço Escolar Tia Damires</h3>
+                        <p class="project-description">
+                            A complete <strong>SaaS-ready</strong> management system for tutoring schools.
+                            It automates <strong>student attendance</strong>, manages <strong>monthly tuition
+                                payments</strong>,
+                            and generates <strong>financial performance reports</strong>.
+                            Built with a focus on usability and data integrity.
+                        </p>
+                        <div class="tech-tags mb-3">
+                            <span class="tech-tag">Django 5</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Financial Dashboards</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a href="/projetos/reforco/" class="btn btn-primary btn-sm">
+                                <i class="fas fa-eye me-2"></i>Live Demo
+                            </a>
+                            <a href="https://github.com/cleiltonrodriguesofc/portfolio_cleilton/tree/development/reforco"
+                                class="btn btn-outline-dark btn-sm" target="_blank">
+                                <i class="fab fa-github me-2"></i>Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ProgGrãos Project -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="project-card">
+                    <a href="/projetos/prograos/">
+                        <img src="{% static 'img/project-prograos.png' %}" alt="ProGrãos Dashboard"
+                            class="project-image">
+                    </a>
+                    <div class="project-content">
+                        <h3 class="project-title">ProGrãos</h3>
+                        <p class="project-description">
+                            A robust <strong>Agro-Tech solution</strong> for grain storage logistics.
+                            Handles <strong>truck weighing (Tare/Gross)</strong>, issues <strong>digital receipts
+                                (PDF)</strong>,
+                            and provides real-time <strong>Profit & Loss (P&L) analysis</strong> for grain shipments.
+                            Optimized for high-volume transactions.
+                        </p>
+                        <div class="tech-tags mb-3">
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">Logic & Math</span>
+                            <span class="tech-tag">PDF Generation</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a href="{% url 'prograos:dashboard' %}" class="btn btn-primary btn-sm">
+                                <i class="fas fa-eye me-2"></i>Live Demo
+                            </a>
+                            <a href="https://github.com/cleiltonrodriguesofc/portfolio_cleilton/tree/development/prograos"
+                                class="btn btn-outline-dark btn-sm" target="_blank">
+                                <i class="fab fa-github me-2"></i>Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brokerage Analyzer Project -->
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="project-card">
+                    <a href="/projetos/brokerage_analyzer/">
+                        <!-- Placeholder image - Please add project-brokerage.png to static/img/ -->
+                        <img src="{% static 'img/project-brokerage_analyzer.png' %}" alt="Brokerage Analyzer Dashboard"
+                            class="project-image"
+                            onerror="this.src='https://placehold.co/600x400?text=Brokerage+Analyzer'">
+                    </a>
+                    <div class="project-content">
+                        <h3 class="project-title">Brokerage Note Analyzer</h3>
+                        <p class="project-description">
+                            A specialized <strong>Fintech tool</strong> that uses <strong>Regex and PDF Parsing</strong>
+                            to extract trading data (Stocks, Options, Futures) from brokerage notes.
+                            It calculates <strong>Income Tax (IRPF)</strong> liabilities automatically, eliminating
+                            manual errors.
+                        </p>
+                        <div class="tech-tags mb-3">
+                            <span class="tech-tag">Python & Pandas</span>
+                            <span class="tech-tag">Data Engineering</span>
+                            <span class="tech-tag">Automation</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <a href="/projetos/brokerage_analyzer/" class="btn btn-primary btn-sm">
+                                <i class="fas fa-eye me-2"></i>Live Demo
+                            </a>
+                            <a href="https://github.com/cleiltonrodriguesofc/portfolio_cleilton/tree/development/brokerage_analyzer"
+                                class="btn btn-outline-dark btn-sm" target="_blank">
+                                <i class="fab fa-github me-2"></i>Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+</section>
+
+{% endblock %}
